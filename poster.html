@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SerifML;font-weight:900;src:url(assets/fonts/noto-serif-malayalam-malayalam-900-normal.woff2)}
+@font-face{font-family:SerifML;font-weight:700;src:url(assets/fonts/noto-serif-malayalam-malayalam-700-normal.woff2)}
+@font-face{font-family:Manjari;font-weight:700;src:url(assets/fonts/manjari-malayalam-700-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:900;src:url(assets/fonts/playfair-display-latin-900-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:700;src:url(assets/fonts/playfair-display-latin-700-normal.woff2)}
+@font-face{font-family:Playfair;font-weight:700;font-style:italic;src:url(assets/fonts/playfair-display-latin-700-italic.woff2)}
+@font-face{font-family:Outfit;font-weight:400;src:url(assets/fonts/outfit-latin-400-normal.woff2)}
+@font-face{font-family:Outfit;font-weight:600;src:url(assets/fonts/outfit-latin-600-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;background:radial-gradient(120% 70% at 50% 12%,#0f4a3a,#0a352a 70%);font-family:Outfit,sans-serif;color:#fff}
+.band{position:absolute;left:0;right:0;height:26px;background:#c8962e;display:flex;gap:0}
+.band i{flex:1;margin:5px 5px;background:#0f4a3a;border:2px solid #e8c15a}
+.t{top:0}.b{bottom:0}
+.g{background:linear-gradient(#fff0b8,#e8c15a 55%,#c8962e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lg{position:absolute;left:458px;top:64px;width:164px;height:150px;border-radius:30px;background:#fff;padding:10px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.lg img{width:100%;height:100%;object-fit:contain}
+.art{position:absolute}
+.pill{position:absolute;left:190px;right:190px;top:254px;height:48px;border:2px solid #e8c15a;border-radius:30px;text-align:center;line-height:44px;font-weight:600;letter-spacing:3px;font-size:21px;color:#f1cf72}
+.h1{position:absolute;left:0;right:0;top:312px;text-align:center;font-family:SerifML;font-weight:900;font-size:104px;line-height:1.35}
+.h2{position:absolute;left:0;right:0;top:470px;text-align:center;font-family:Manjari;font-weight:700;font-size:74px;color:#d9a93f;line-height:1.2}
+.it{position:absolute;left:0;right:0;top:596px;text-align:center;font-family:Playfair;font-style:italic;font-weight:700;font-size:38px}
+.dc{position:absolute;left:240px;top:664px;width:600px;height:160px;border-radius:24px;overflow:hidden;display:flex;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.dc .l{width:200px;background:#8a1d2c;text-align:center;padding-top:18px}
+.dc .l b{display:block;font-family:Playfair;font-size:84px;line-height:1}
+.dc .l span{font-weight:600;letter-spacing:3px;font-size:21px}
+.dc .r{flex:1;padding:36px 26px;color:#0f4a3a}
+.dc .r b{font-family:Playfair;font-size:44px;display:block}
+.dc .r span{font-size:23px;color:#6b4a2a;display:block;margin-top:8px}
+.tr{position:absolute;left:62px;top:866px;width:240px}
+.tt{position:absolute;left:352px;top:870px;width:680px}
+.tt .m{font-family:Manjari;font-weight:700;font-size:56px;color:#e8c15a;line-height:1.2}
+.tt .e{font-family:Playfair;font-style:italic;font-weight:700;font-size:32px;margin-top:6px}
+.tt p{font-size:26px;line-height:1.5;margin-top:12px}
+.cards{position:absolute;left:36px;right:36px;top:1216px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cd{border:2px solid #8a7a3a;border-radius:24px;background:rgba(255,255,255,.08);padding:22px 24px;height:210px}
+.cd h4{font-family:Playfair;font-weight:900;color:#e8c15a;font-size:31px;line-height:1.15}
+.cd p{font-size:21px;line-height:1.42;margin-top:8px;color:#f1ead6}
+.cd b{display:block;font-size:20px;margin-top:8px}
+.cta{position:absolute;left:36px;right:36px;top:1676px;height:116px;border-radius:24px;background:linear-gradient(#e8c15a,#c8962e);text-align:center;color:#2d1a05;padding-top:14px}
+.cta b{font-family:Playfair;font-weight:900;font-size:42px;display:block;line-height:1.2}
+.cta span{font-weight:600;font-size:24px}
+.ct{position:absolute;left:36px;right:36px;top:1808px;display:flex;justify-content:space-between}
+.ct div b{display:block;font-family:Playfair;font-weight:900;color:#e8c15a;font-size:32px}
+.ct div span{font-size:26px}
+.ct div:last-child{text-align:right}
+</style></head><body>
+<div class="band t" id="t"></div><div class="band b" id="b"></div>
+<img class="art" src="assets/art/kathakali.png" style="left:18px;top:74px;width:178px">
+<img class="art" src="assets/art/veena.png" style="left:205px;top:66px;height:96px">
+<img class="art" src="assets/art/dancer.png" style="left:820px;top:90px;height:100px">
+<img class="art" src="assets/art/woman.png" style="left:900px;top:56px;height:310px">
+<div class="lg"><img src="assets/images/logo.png"></div>
+<div class="pill">PRAVASI WELFARE BAHRAIN · 15TH ANNIVERSARY</div>
+<div class="h1 g">പ്രവാസോത്സവം</div>
+<div class="h2">ജില്ലാ സംഗമം</div>
+<div class="it">Pravasolsavam 2027 · District &amp; Organisation Leaders' Meet</div>
+<div class="dc"><div class="l"><b>21</b><span>DEC 2026</span></div><div class="r"><b>Monday · 8 PM</b><span>📍 Pravasi Center, Zinj</span></div></div>
+<div class="tr"><svg style="width:100%" viewBox="0 0 300 380" role="img" aria-label="Golden trophy">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8a5a10"/><stop offset=".3" stop-color="#f6d77a"/><stop offset=".55" stop-color="#c8962e"/><stop offset="1" stop-color="#6e450a"/></linearGradient>
+<linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#2a1a05"/><stop offset=".5" stop-color="#5a3a0c"/><stop offset="1" stop-color="#2a1a05"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="-1.2 0" to="1.2 0" dur="3.2s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="cup"><path d="M70 40h160c0 90-20 150-80 170-60-20-80-80-80-170z"/></clipPath></defs>
+<path d="M70 70C20 70 20 150 78 168" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
+<path d="M230 70c50 0 50 80-8 98" fill="none" stroke="url(#g)" stroke-width="16" stroke-linecap="round"/>
+<path d="M70 40h160c0 90-20 150-80 170-60-20-80-80-80-170z" fill="url(#g)"/>
+<rect x="-300" y="30" width="600" height="200" fill="url(#sh)" clip-path="url(#cup)" style="mix-blend-mode:overlay"/>
+<ellipse cx="150" cy="40" rx="80" ry="12" fill="#f6d77a"/><ellipse cx="150" cy="40" rx="68" ry="8" fill="#7a4e0c"/>
+<path d="M150 80l10 24 26 3-19 17 6 26-23-13-23 13 6-26-19-17 26-3z" fill="#fff2c4"/>
+<rect x="136" y="208" width="28" height="56" fill="url(#g)"/><rect x="118" y="256" width="64" height="16" rx="5" fill="url(#g)"/>
+<rect x="92" y="270" width="116" height="34" rx="6" fill="url(#g2)"/><rect x="72" y="302" width="156" height="42" rx="8" fill="url(#g)"/>
+<text x="150" y="328" text-anchor="middle" font-family="Playfair,serif" font-weight="900" font-size="15" fill="#3a2406">PRAVASOLSAVAM</text>
+<text x="150" y="289" text-anchor="middle" font-family="Playfair,serif" font-weight="700" font-size="12" fill="#f6d77a">CHAMPION DISTRICT</text>
+<ellipse cx="150" cy="362" rx="100" ry="10" fill="#000" opacity=".25"/></svg></div>
+<div class="tt"><div class="m">ഏവർ റോളിങ് ട്രോഫി</div><div class="e">The Ever-Rolling Trophy</div>
+<p>14 districts compete across <b>24 competitions</b>. The overall champion district lifts the Ever-Rolling Trophy at the Grand Finale on <b>26 March 2027</b>. Entries only through districts, open to members of any organisation. Points and trophies at district level.</p></div>
+<div class="cards">
+<div class="cd"><h4>8 &amp; 9 Jan</h4><p>Mimicry · Mime · Mono Act · Stand-up Comedy · Story, Poem &amp; Essay writing (Malayalam and English)</p><b>10 events</b></div>
+<div class="cd"><h4>22 &amp; 23 Jan</h4><p>Mappilappattu · Nadan Pattu · Lalithaganam · Kavithalapanam · Malayalam &amp; English Speech</p><b>6 events</b></div>
+<div class="cd"><h4>19 Mar · Group Stage &amp; Dance</h4><p>Oppana · Kolkali · Thiruvathira · Margamkali · Duff Muttu · Drama · Kuchipudi · Bharatanatyam</p><b>8 events · BMC Media City · 2 stages</b></div>
+<div class="cd"><h4>26 Mar · Grand Finale</h4><p>Winners perform · Ever-Rolling Trophy · prize distribution</p><b>Indian Club</b></div>
+</div>
+<div class="cta"><b>Every district. Every organisation. Please attend.</b><span>Confirm your attendance with the contacts below</span></div>
+<div class="ct"><div><b>Badarudheen</b><span>+973 3671 0698</span></div><div><b>Akbar Shah</b><span>+973 3661 7916</span></div></div>
+<script>for(const id of ['t','b']){const e=document.getElementById(id);e.innerHTML='<i></i>'.repeat(28)}</script>
+</body></html>
